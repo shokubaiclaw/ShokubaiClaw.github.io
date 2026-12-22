@@ -1,12 +1,29 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.harrisonaiagents.coldledger",
       "sha256_cert_fingerprints": [
         "16:79:14:64:54:64:9F:72:EF:2B:D1:95:A6:D7:86:21:7A:41:94:18:17:61:A6:39:41:47:FD:94:BC:5A:4D:F8",
         "4B:33:D3:45:DD:82:77:F1:57:D7:D8:ED:D7:8C:5C:00:A6:DF:22:53:4A:20:FE:E3:38:CF:38:0E:BF:3B:38:1F"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.harrisonaiagents.dwellsafe",
+      "sha256_cert_fingerprints": [
+        "3D:B3:86:CA:48:69:C8:14:44:D0:11:E6:3F:E3:5B:75:0B:BB:7F:9C:46:B6:E9:FD:79:5B:C8:A5:94:98:A1:E1",
+        "D7:71:36:95:68:05:F8:5D:68:26:29:21:7D:48:8C:8D:70:60:6F:B1:7E:F9:1E:4B:76:D8:16:67:86:9D:91:05",
+        "F6:9A:16:BB:7A:D3:1A:97:98:0D:62:68:20:F8:25:A3:F7:55:42:9C:45:4F:0A:AA:88:09:54:18:B7:29:AE:E9",
+        "7D:E7:61:E0:8C:57:FC:2B:D0:F1:A8:77:25:88:0D:6E:E7:12:CE:5A:8A:95:8D:61:89:C9:C3:42:2B:CD:C8:D5"
       ]
     }
   }
