@@ -26,5 +26,20 @@
         "7D:E7:61:E0:8C:57:FC:2B:D0:F1:A8:77:25:88:0D:6E:E7:12:CE:5A:8A:95:8D:61:89:C9:C3:42:2B:CD:C8:D5"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.harrisonaiagents.gradeyard",
+      "sha256_cert_fingerprints": [
+        "E5:C1:4E:40:72:E3:4A:0A:ED:AA:E1:5D:A9:0D:FD:3A:A6:55:12:61:58:0E:0F:95:2A:D7:4E:02:ED:08:4D:FC",
+        "15:DA:81:04:83:E2:9D:61:79:27:25:91:8B:41:C1:76:03:16:FA:92:F1:17:DE:E5:D2:C0:00:40:9F:29:00:78",
+        "54:62:54:9E:79:DA:DA:54:2A:4E:95:7A:21:3B:F9:EA:FD:9E:AA:0F:8D:FD:8B:F0:45:7C:03:4C:31:2C:5B:CB",
+        "F9:7B:52:66:0A:D9:A7:AD:83:71:2A:B7:01:EE:B3:5E:A0:BD:7A:0C:56:48:9E:1D:B2:82:6C:FA:AA:BF:77:C7"
+      ]
+    }
   }
 ]
